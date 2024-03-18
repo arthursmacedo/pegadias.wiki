@@ -1,1 +1,1 @@
-![](https://github.com/arthursmacedo/pegadias/logo/pegadias.png)
+![](https://github.com/arthursmacedo/pegadias/tree/main/logo/pegadias.png)
